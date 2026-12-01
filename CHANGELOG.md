@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.0.4 — 2026-12-01
+
+Self-published in the BB Community marketplace.
+
+- `package.json` now carries `bbMarketplace`: category `agents-and-providers`,
+  secondary `token-usage-and-limits`, and the panel screenshot. The crawler
+  reads the listing from the newest release tag, so later `v0.0.x` tags update
+  it without a pull request.
+- Repository opt-in is the `bb-plugin` GitHub topic; no marketplace PR is
+  needed.
+
 ## 0.0.3 — 2026-11-26
 
 Fresh Git installs load again, and model names in bb's picker keep their

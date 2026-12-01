@@ -33,7 +33,7 @@ ACP-провайдера `routerai-managed` — «managed-профиль OpenCod
 | Что | Значение |
 | --- | --- |
 | Репозиторий | корень этого репозитория, файлы в корне (одно-плагинный репозиторий) |
-| Версия | `0.0.3` (`package.json`) |
+| Версия | `0.0.4` (`package.json`) |
 | Совместимость | bb `>=0.50`, plugin SDK `>=0.6.157`, OpenCode 2.x |
 | Тесты | 50, `npm test` — зелёные; `npx tsc --noEmit` — чисто |
 | Лицензия | MIT (`LICENSE`) |
@@ -198,7 +198,7 @@ core/provider.ts buildProviderDeclaration()  →  bb.providers.register()
 | `core/refresh.ts` | тексты ошибок refresh (сеть, 401/403, 429, прочие HTTP) и сообщения о работе на кэше |
 | `core/state.ts` | wire-типы RPC и страницы (без рантайм-импортов) |
 | `PLUGIN_OVERVIEW.md` | длинное описание для страницы в маркетплейсе (≤ 4000 символов) |
-| `docs/PUBLISHING.md` | как выпустить релиз и открыть PR в `get-bb/marketplace` |
+| `docs/PUBLISHING.md` | как выпустить релиз и опубликовать в маркетплейсе без PR (тема `bb-plugin` + тег) |
 | `.github/workflows/ci.yml` | GitHub Actions: `npm ci`, тесты, `tsc --noEmit` |
 | `tests/*.test.ts` | 50 тестов: каталог, конфиг, провайдер, refresh-сообщения, сортировка, неизменность пользовательского конфига |
 | `skills/routerai-managed/SKILL.md` | скилл для агентов bb (как включать модели, обновлять каталог, применять конфиг) |
